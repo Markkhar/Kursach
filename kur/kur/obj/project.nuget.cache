@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "aoABNN8kbWY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\markk\\Desktop\\Kursach\\kur\\kur\\kur.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\markk\\.nuget\\packages\\guna.ui2.winforms\\2.0.4.7\\guna.ui2.winforms.2.0.4.7.nupkg.sha512",
+    "C:\\Users\\markk\\.nuget\\packages\\system.management\\7.0.0\\system.management.7.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
